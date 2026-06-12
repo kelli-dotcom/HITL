@@ -6,7 +6,7 @@ A lightweight open convention for AI coding agents working alongside humans.
 
 Agent instruction files (`AGENTS.md`, `CLAUDE.md`, etc.) define how agents must behave. Architectural Decision Records (ADRs) document technical choices made by engineers.
 
-Neither record the *human's* rulings—the key judgment calls regarding taste, scope, product trade-offs, and risk tolerance. Without a central record of these decisions, agents repeatedly ask questions the human has already resolved, or make assumptions on matters they do not own. `HITL.md` records the human's rulings to close this feedback loop.
+Neither record the *human* rulings—the key judgment calls regarding taste, scope, product trade-offs, and risk tolerance. Without a central record of these decisions, agents repeatedly ask questions the human has already resolved, or make assumptions on matters they do not own. `HITL.md` records the human's rulings to close this feedback loop.
 
 ## The Convention
 
